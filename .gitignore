@@ -1,4 +1,12 @@
-.venv/
-.idea/
 __pycache__/
-*.pyc
+*.py[cod]
+*.log
+.venv/
+venv/
+dist/
+build/
+*.spec.bak
+backups/
+logs/
+.idea/
+.vscode/
