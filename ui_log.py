@@ -203,6 +203,23 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_2.addWidget(self.pushButton_2)
 
+        self.pushButton_forgot = QPushButton(self.frame)
+        self.pushButton_forgot.setObjectName(u"pushButton_forgot")
+        self.pushButton_forgot.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
+        self.pushButton_forgot.setStyleSheet(u"QPushButton {\n"
+"    font-family: \"Inter\";\n"
+"    font-size: 11pt;\n"
+"    color: #9B1C1C;\n"
+"    background-color: transparent;\n"
+"    border: none;\n"
+"    padding: 4px;\n"
+"}\n"
+"QPushButton:hover {\n"
+"    text-decoration: underline;\n"
+"}")
+
+        self.verticalLayout_2.addWidget(self.pushButton_forgot)
+
 
         self.verticalLayout_5.addLayout(self.verticalLayout_2)
 
@@ -227,6 +244,7 @@ class Ui_MainWindow(object):
         self.label_5.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0430\u0440\u043e\u043b\u044c:", None))
         self.lineEdit_4.setPlaceholderText(QCoreApplication.translate("MainWindow", u"\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043f\u0430\u0440\u043e\u043b\u044c", None))
         self.pushButton.setText(QCoreApplication.translate("MainWindow", u"\u0412\u043e\u0439\u0442\u0438", None))
+        self.pushButton_forgot.setText(QCoreApplication.translate("MainWindow", u"\u0417\u0430\u0431\u044b\u043b\u0438 \u043f\u0430\u0440\u043e\u043b\u044c?", None))
         self.pushButton_2.setText(QCoreApplication.translate("MainWindow", u"\u0421\u043e\u0437\u0434\u0430\u0442\u044c \u0430\u043a\u043a\u0430\u0443\u043d\u0442", None))
     # retranslateUi
 

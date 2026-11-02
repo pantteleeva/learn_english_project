@@ -19,7 +19,10 @@ from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QHBoxLayout,
     QHeaderView, QLabel, QLineEdit, QMainWindow,
     QPushButton, QSizePolicy, QSpacerItem, QTableView,
     QVBoxLayout, QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:  # иконки не загрузятся, но окно откроется
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -493,6 +496,26 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_6.addWidget(self.pushButton_7)
 
+        self.pushButton_diff = QPushButton(self.frame_7)
+        self.pushButton_diff.setObjectName(u"pushButton_diff")
+        self.pushButton_diff.setStyleSheet(u"QPushButton {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    font-weight: bold;\n"
+"    color: #9B1C1C; \n"
+"    background-color: #FDECEC;\n"
+"    border: 2px solid #9B1C1C;\n"
+"    border-radius: 12px;\n"
+"    padding: 6px 16px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #FAD1D1;\n"
+"}\n"
+"")
+
+        self.verticalLayout_6.addWidget(self.pushButton_diff)
+
         self.pushButton_11 = QPushButton(self.frame_7)
         self.pushButton_11.setObjectName(u"pushButton_11")
         self.pushButton_11.setStyleSheet(u"QPushButton {\n"
@@ -642,6 +665,7 @@ class Ui_MainWindow(object):
         self.label_7.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0430\u043f\u043a\u0430 \u0434\u043b\u044f \u043a\u043e\u043f\u0438\u0439", None))
         self.pushButton_12.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0431\u0437\u043e\u0440...", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u0420\u0443\u0447\u043d\u044b\u0435 \u043e\u043f\u0435\u0440\u0430\u0446\u0438\u0438", None))
+        self.pushButton_diff.setText(QCoreApplication.translate("MainWindow", u"\u0420\u0430\u0437\u043d\u043e\u0441\u0442\u043d\u0430\u044f \u043a\u043e\u043f\u0438\u044f", None))
         self.pushButton_7.setText(QCoreApplication.translate("MainWindow", u"\u0421\u043e\u0437\u0434\u0430\u0442\u044c \u043a\u043e\u043f\u0438\u044e \u0441\u0435\u0439\u0447\u0430\u0441", None))
         self.pushButton_11.setText(QCoreApplication.translate("MainWindow", u"\u0412\u043e\u0441\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c \u0438\u0437 \u043a\u043e\u043f\u0438\u0438", None))
         self.label_8.setText(QCoreApplication.translate("MainWindow", u"\u0421\u043f\u0438\u0441\u043e\u043a \u0440\u0435\u0437\u0435\u0440\u0432\u043d\u044b\u0445 \u043a\u043e\u043f\u0438\u0439", None))

@@ -1,8 +1,28 @@
 import importlib
 import sys
+import time
 
-from PySide6.QtCore import Qt
-from PySide6.QtWidgets import QApplication, QMainWindow, QMessageBox, QPushButton
+from PySide6.QtCore import QSettings, Qt
+from PySide6.QtGui import QGuiApplication
+from PySide6.QtWidgets import QApplication, QMainWindow, QLineEdit, QMessageBox, QPushButton
+
+import app_logging
+import error_dialog
+import screens
+from db import authenticate
+
+log = app_logging.get("main")
+SETTINGS_ORG, SETTINGS_APP = "EnglishSpelling", "EnglishApp"
+MIN_WINDOW = (1024, 768)  # минимальный размер окна по требованиям
+
+SCREEN_TITLES = {
+    "login": "Вход", "registration": "Регистрация", "twofa": "Код подтверждения", "user_main": "Проверка", "user_exercise": "Упражнения",
+    "user_history": "История", "user_progress": "Прогресс", "prepod_results": "Результаты", "prepod_rule": "Правила",
+    "prepod_exercise": "Упражнения", "prepod_import": "Импорт/Экспорт", "prepod_trash": "Корзина", "admin_main": "Главная",
+    "admin_edit_user": "Пользователи", "admin_results": "Результаты", "admin_rule": "Справочники", "admin_copies": "Копии",
+    "admin_logs": "Журналы", "admin_api": "Внешнее API", "admin_trash_users": "Корзина", "admin_trash_rule": "Корзина",
+}
+ROLE_TITLES = {"user": "Ученик", "prepod": "Преподаватель", "admin": "Администратор"}
 
 SCREENS = {
     "login": "ui_log",
@@ -83,6 +103,11 @@ class Navigator:
         self.window = None
         self.dialog = None
         self.login = ""
+        self.full_name = ""
+        self.user = None
+        self.current_key = None
+        self.dialog_origin = None  #экран, с которого открыт диалог экспорта
+        self.history, self.hist_pos = [], -1  # история переходов (назад/вперёд)
 
     def _build(self, key, parent=None):
         module = importlib.import_module(SCREENS[key])
@@ -92,28 +117,45 @@ class Navigator:
         self._wire(win, key)
         return win
 
-    def go(self, key):
+    def _save_geometry(self, win):
+        if win is not None:
+            QSettings(SETTINGS_ORG, SETTINGS_APP).setValue("geometry", win.saveGeometry())
+
+    def go(self, key, _history=False):
         if self.dialog:
             self.dialog.close()
             self.dialog = None
 
         new = self._build(key)
+        self.current_key = key
+        if self.user is None:
+            self.history, self.hist_pos = [], -1
+        elif not _history and (not self.history or self.history[self.hist_pos] != key):
+            self.history = self.history[: self.hist_pos + 1] + [key]
+            self.hist_pos = len(self.history) - 1
         old = self.window
+        new.setMinimumSize(*MIN_WINDOW)
 
         if old is not None:
             new.resize(old.size())
             new.move(old.pos())
+        else:  #первый запуск: размер и положение, сохранённые при прошлом закрытии (в т.ч. на другом мониторе)
+            saved = QSettings(SETTINGS_ORG, SETTINGS_APP).value("geometry")
+            if saved is not None:
+                new.restoreGeometry(saved)
         self.window = new
         if old is not None and old.isMaximized():
             new.showMaximized()
         else:
             new.show()
         if old is not None:
+            self._save_geometry(old)
             old.close()
 
     def open_dialog(self, key):
         if self.dialog:
             self.dialog.close()
+        self.dialog_origin = self.current_key
         self.dialog = self._build(key, parent=self.window)
         self.dialog.setWindowModality(Qt.WindowModality.ApplicationModal)
         self.dialog.show()
@@ -125,17 +167,13 @@ class Navigator:
             ui.pushButton.clicked.connect(lambda: self.try_login(win))
             ui.lineEdit_3.returnPressed.connect(lambda: self.try_login(win))
             ui.lineEdit_4.returnPressed.connect(lambda: self.try_login(win))
+            ui.lineEdit_4.setEchoMode(QLineEdit.EchoMode.Password)  # пароль точками
             ui.pushButton_2.clicked.connect(lambda: self.go("registration"))
             return
 
         if key == "registration":
-            ui.pushButton.clicked.connect(lambda: self.go("twofa"))
+            ui.pushButton.clicked.connect(screens.slot(win, lambda: screens.try_register(self, win)))
             ui.pushButton_2.clicked.connect(lambda: self.go("login"))
-            return
-
-        if key == "twofa":
-            ui.pushButton.clicked.connect(lambda: self.go("user_main"))
-            ui.pushButton_2.clicked.connect(lambda: self.go("registration"))
             return
 
         role = key.split("_")[0]
@@ -158,29 +196,65 @@ class Navigator:
                 btn.clicked.connect(lambda checked=False, k=target: self.go(k))
 
         if sidebar and hasattr(ui, "label_6"):
-            ui.label_6.setText(self.login)
+            ui.label_6.setText(self.full_name)
+
+        screens.setup(self, win, key)  #данные из БД на экране
 
     def try_login(self, win):
-        login = win.ui.lineEdit_3.text().strip().lower()
-        start = START_SCREEN.get(login)
-        if start is None:
-            QMessageBox.warning(
-                win, "Вход", "Неверный логин.\nДля проверки введите: admin, prepod или user."
-            )
+        login = win.ui.lineEdit_3.text().strip()
+        password = win.ui.lineEdit_4.text()
+
+        if not login or not password:
+            QMessageBox.warning(win, "Вход", "Введите логин и пароль.")
             return
-        self.login = login
-        self.go(start)
+
+        try:
+            user, error = authenticate(login, password)
+        except Exception as e:
+            log.exception("Не удалось проверить логин и пароль")
+            error_dialog.show_error(win, e)
+            return
+
+        if error:
+            log.warning("Неудачная попытка входа: login=%s, причина: %s", login, error)
+            QMessageBox.warning(win, "Вход", error)
+            win.ui.lineEdit_4.clear()
+            return
+
+        self.finish_login(win, user)
+
+    def finish_login(self, win, user):
+        self.user = user
+        self.login = user["login"]
+        self.full_name = user["full_name"]
+        log.info("Вход выполнен: user_id=%s, роль=%s", user["id"], user["role"])
+        self.go(START_SCREEN[user["role"]])
 
     def logout(self):
+        log.info("Выход из приложения: user_id=%s", self.user["id"] if self.user else None)
+        self.user = None
         self.login = ""
+        self.full_name = ""
         self.go("login")
 
 
 def main():
+    app_logging.setup()
+    # масштабирование без округления: чёткое окно на мониторах с дробным масштабом (125%, 150%)
+    QGuiApplication.setHighDpiScaleFactorRoundingPolicy(Qt.HighDpiScaleFactorRoundingPolicy.PassThrough)
+    started = time.monotonic()
     app = QApplication(sys.argv)
+    app_logging.install_excepthook(lambda exc: error_dialog.show_error(None, exc))
+    applied = migrate.apply_pending()  
+    if applied:
+        log.info("Применены миграции БД: %s", ", ".join(applied))
     nav = Navigator()
+    app.aboutToQuit.connect(lambda: nav._save_geometry(nav.window))
     nav.go("login")
-    sys.exit(app.exec())
+    log.info("Приложение запущено за %.2f с", time.monotonic() - started)
+    code = app.exec()
+    log.info("Приложение закрыто")
+    sys.exit(code)
 
 
 if __name__ == "__main__":

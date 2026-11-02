@@ -19,7 +19,10 @@ from PySide6.QtWidgets import (QApplication, QFrame, QGridLayout, QHBoxLayout,
     QHeaderView, QLabel, QMainWindow, QPushButton,
     QSizePolicy, QSpacerItem, QTableView, QVBoxLayout,
     QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:  # иконки не загрузятся, но окно откроется
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -413,6 +416,20 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_4.addWidget(self.frame_7)
 
+        self.frame_8 = QFrame(self.centralwidget)
+        self.frame_8.setObjectName(u"frame_8")
+        self.frame_8.setMinimumSize(QSize(0, 250))
+        self.frame_8.setMaximumSize(QSize(16777215, 250))
+        self.frame_8.setStyleSheet(u"QFrame#frame_8 {\n"
+"    background-color: #FFFFFF;\n"
+"    border: 1px solid #EBD6D8; \n"
+"    border-radius: 16px;\n"
+"}")
+        self.frame_8.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_8.setFrameShadow(QFrame.Shadow.Raised)
+
+        self.horizontalLayout_4.addWidget(self.frame_8)
+
 
         self.verticalLayout_6.addLayout(self.horizontalLayout_4)
 
@@ -541,7 +558,7 @@ class Ui_MainWindow(object):
         self.label_7.setText(QCoreApplication.translate("MainWindow", u"TextLabel", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u043e\u0432\u0435\u0440\u043e\u043a \u0437\u0430 \u0441\u0443\u0442\u043a\u0438", None))
         self.label_8.setText(QCoreApplication.translate("MainWindow", u"TextLabel", None))
-        self.label_5.setText(QCoreApplication.translate("MainWindow", u"\u0418\u0441\u043f\u043e\u0440\u0442\u043e\u0432 \u0437\u0430 \u043c\u0435\u0441\u044f\u0446", None))
+        self.label_5.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442\u043e\u0432 \u0437\u0430 \u043c\u0435\u0441\u044f\u0446", None))
         self.label_10.setText(QCoreApplication.translate("MainWindow", u"TextLabel", None))
         self.pushButton_7.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0431\u043d\u043e\u0432\u0438\u0442\u044c", None))
     # retranslateUi

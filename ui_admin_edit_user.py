@@ -19,7 +19,10 @@ from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QHBoxLayout,
     QHeaderView, QLabel, QLineEdit, QMainWindow,
     QPushButton, QSizePolicy, QSpacerItem, QTableView,
     QVBoxLayout, QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:  # иконки не загрузятся, но окно откроется
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -482,6 +485,38 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_5.addWidget(self.label_2)
 
+        self.verticalLayout_fio = QVBoxLayout()
+        self.verticalLayout_fio.setObjectName(u"verticalLayout_fio")
+        self.label_fio = QLabel(self.frame_2)
+        self.label_fio.setObjectName(u"label_fio")
+        self.label_fio.setStyleSheet(u"QLabel {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    color: #9B1C1C;\n"
+"    background-color: none;\n"
+"    border: none;\n"
+"    padding: 6px 12px;\n"
+"\tfont-weight: bold;\n"
+"}")
+
+        self.verticalLayout_fio.addWidget(self.label_fio)
+
+        self.lineEdit_fio = QLineEdit(self.frame_2)
+        self.lineEdit_fio.setObjectName(u"lineEdit_fio")
+        self.lineEdit_fio.setStyleSheet(u"QLineEdit{\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    color: #1A1A1A;\n"
+"    background-color: #FFFFFF;\n"
+"    border: 1px solid #9B1C1C;\n"
+"    border-radius: 10px;\n"
+"    padding: 6px 12px;\n"
+"}")
+
+        self.verticalLayout_fio.addWidget(self.lineEdit_fio)
+
+        self.verticalLayout_5.addLayout(self.verticalLayout_fio)
+
         self.verticalLayout = QVBoxLayout()
         self.verticalLayout.setObjectName(u"verticalLayout")
         self.label_3 = QLabel(self.frame_2)
@@ -644,6 +679,65 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_5.addLayout(self.verticalLayout_3)
 
+        self.verticalLayout_temp = QVBoxLayout()
+        self.verticalLayout_temp.setObjectName(u"verticalLayout_temp")
+        self.label_temp = QLabel(self.frame_2)
+        self.label_temp.setObjectName(u"label_temp")
+        self.label_temp.setStyleSheet(u"QLabel {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    color: #9B1C1C;\n"
+"    background-color: none;\n"
+"    border: none;\n"
+"    padding: 6px 12px;\n"
+"\tfont-weight: bold;\n"
+"}")
+
+        self.verticalLayout_temp.addWidget(self.label_temp)
+
+        self.horizontalLayout_temp = QHBoxLayout()
+        self.horizontalLayout_temp.setObjectName(u"horizontalLayout_temp")
+        self.lineEdit_temp = QLineEdit(self.frame_2)
+        self.lineEdit_temp.setObjectName(u"lineEdit_temp")
+        self.lineEdit_temp.setReadOnly(True)
+        self.lineEdit_temp.setStyleSheet(u"QLineEdit{\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 11pt;\n"
+"    font-weight: bold;\n"
+"    color: #9B1C1C;\n"
+"    background-color: #FDECEC;\n"
+"    border: 1px dashed #9B1C1C;\n"
+"    border-radius: 10px;\n"
+"    padding: 6px 12px;\n"
+"}")
+
+        self.horizontalLayout_temp.addWidget(self.lineEdit_temp)
+
+        self.pushButton_copy_temp = QPushButton(self.frame_2)
+        self.pushButton_copy_temp.setObjectName(u"pushButton_copy_temp")
+        self.pushButton_copy_temp.setStyleSheet(u"QPushButton {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    font-weight: bold;\n"
+"    color: #9B1C1C; \n"
+"    background-color: #FDECEC;\n"
+"    border: 2px solid #9B1C1C;\n"
+"    border-radius: 12px;\n"
+"    padding: 6px 16px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #FAD1D1;\n"
+"}")
+
+        self.horizontalLayout_temp.addWidget(self.pushButton_copy_temp)
+
+
+        self.verticalLayout_temp.addLayout(self.horizontalLayout_temp)
+
+
+        self.verticalLayout_5.addLayout(self.verticalLayout_temp)
+
         self.pushButton_16 = QPushButton(self.frame_2)
         self.pushButton_16.setObjectName(u"pushButton_16")
         self.pushButton_16.setStyleSheet(u"QPushButton {\n"
@@ -748,6 +842,11 @@ class Ui_MainWindow(object):
         self.pushButton_13.setText(QCoreApplication.translate("MainWindow", u"\u041d\u0430\u0439\u0442\u0438", None))
         self.label_2.setText(QCoreApplication.translate("MainWindow", u"\u0423\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u0435\u043c", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u041b\u043e\u0433\u0438\u043d", None))
+        self.label_fio.setText(QCoreApplication.translate("MainWindow", u"\u0424\u0418\u041e", None))
+        self.lineEdit_fio.setPlaceholderText(QCoreApplication.translate("MainWindow", u"\u0424\u0430\u043c\u0438\u043b\u0438\u044f \u0418\u043c\u044f \u041e\u0442\u0447\u0435\u0441\u0442\u0432\u043e", None))
+        self.label_temp.setText(QCoreApplication.translate("MainWindow", u"\u0412\u0440\u0435\u043c\u0435\u043d\u043d\u044b\u0439 \u043f\u0430\u0440\u043e\u043b\u044c", None))
+        self.lineEdit_temp.setPlaceholderText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u044f\u0432\u0438\u0442\u0441\u044f \u043f\u043e\u0441\u043b\u0435 \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044f \u0438\u043b\u0438 \u0441\u0431\u0440\u043e\u0441\u0430", None))
+        self.pushButton_copy_temp.setText(QCoreApplication.translate("MainWindow", u"\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c", None))
         self.label_7.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043b. \u043f\u043e\u0447\u0442\u0430", None))
         self.label_4.setText(QCoreApplication.translate("MainWindow", u"\u0420\u043e\u043b\u044c", None))
         self.label_5.setText(QCoreApplication.translate("MainWindow", u"\u0421\u0442\u0430\u0442\u0443\u0441", None))

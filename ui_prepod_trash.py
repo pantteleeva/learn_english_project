@@ -19,7 +19,10 @@ from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QGridLayout,
     QHBoxLayout, QHeaderView, QLabel, QLineEdit,
     QMainWindow, QPushButton, QSizePolicy, QSpacerItem,
     QTableView, QVBoxLayout, QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:  # иконки не загрузятся, но окно откроется
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -81,18 +84,17 @@ class Ui_MainWindow(object):
 
         self.pushButton_3 = QPushButton(self.frame)
         self.pushButton_3.setObjectName(u"pushButton_3")
-        self.pushButton_3.setStyleSheet(u"QPushButton {\n"
+        self.pushButton_3.setStyleSheet(u"QPushButton{\n"
 "    font-family: \"Inter\", sans-serif;\n"
 "    font-size: 10pt;\n"
-"    font-weight: bold;\n"
-"    color: #9B1C1C;\n"
-"    background-color: #FDECEC; \n"
+"    color: #9B1C1C; \n"
+"    background-color: transparent;\n"
 "    border: none;\n"
-"    border-radius: 12px;\n"
-"    padding: 6px 16px;\n"
+"    padding: 6px 12px;\n"
 "}\n"
-"QPushButton {\n"
-"    background-color: #FAD1D1;\n"
+"QPushButton:hover {\n"
+"    background-color: #FDECEC; \n"
+"    border-radius: 12px;\n"
 "}")
 
         self.horizontalLayout_2.addWidget(self.pushButton_3)
@@ -113,6 +115,24 @@ class Ui_MainWindow(object):
 "}")
 
         self.horizontalLayout_2.addWidget(self.pushButton_4)
+
+        self.pushButton_trash_tab = QPushButton(self.frame)
+        self.pushButton_trash_tab.setObjectName(u"pushButton_trash_tab")
+        self.pushButton_trash_tab.setStyleSheet(u"QPushButton#pushButton_trash_tab {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    font-weight: bold;\n"
+"    color: #9B1C1C;\n"
+"    background-color: #FDECEC; \n"
+"    border: none;\n"
+"    border-radius: 12px;\n"
+"    padding: 6px 16px;\n"
+"}\n"
+"QPushButton#pushButton_trash_tab {\n"
+"    background-color: #FAD1D1;\n"
+"}")
+
+        self.horizontalLayout_2.addWidget(self.pushButton_trash_tab)
 
         self.horizontalLayout = QHBoxLayout()
         self.horizontalLayout.setObjectName(u"horizontalLayout")
@@ -404,6 +424,7 @@ class Ui_MainWindow(object):
         self.pushButton_3.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u0430\u0432\u0438\u043b\u0430", None))
         self.pushButton_4.setText(QCoreApplication.translate("MainWindow", u"\u0423\u043f\u0440\u0430\u0436\u043d\u0435\u043d\u0438\u044f", None))
         self.pushButton_5.setText(QCoreApplication.translate("MainWindow", u"\u0418\u043c\u043f\u043e\u0440\u0442/\u042d\u043a\u0441\u043f\u043e\u0440\u0442", None))
+        self.pushButton_trash_tab.setText(QCoreApplication.translate("MainWindow", u"\u041a\u043e\u0440\u0437\u0438\u043d\u0430", None))
         self.pushButton_6.setText("")
         self.label_6.setText(QCoreApplication.translate("MainWindow", u"login", None))
         self.pushButton.setText(QCoreApplication.translate("MainWindow", u"\u0412\u044b\u0439\u0442\u0438", None))

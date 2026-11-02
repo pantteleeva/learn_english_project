@@ -19,7 +19,10 @@ from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QGridLayout,
     QHBoxLayout, QLabel, QLineEdit, QMainWindow,
     QPushButton, QSizePolicy, QSpacerItem, QVBoxLayout,
     QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:  # иконки не загрузятся, но окно откроется
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -629,7 +632,7 @@ class Ui_MainWindow(object):
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442 \u0434\u0430\u043d\u043d\u044b\u0445", None))
         self.label_7.setText(QCoreApplication.translate("MainWindow", u"\u0414\u0430\u043d\u043d\u044b\u0435", None))
         self.label_8.setText(QCoreApplication.translate("MainWindow", u"\u0424\u0430\u0439\u043b", None))
-        self.pushButton_9.setText(QCoreApplication.translate("MainWindow", u"CVG", None))
+        self.pushButton_9.setText(QCoreApplication.translate("MainWindow", u"CSV", None))
         self.pushButton_10.setText(QCoreApplication.translate("MainWindow", u"PDF", None))
         self.pushButton_11.setText(QCoreApplication.translate("MainWindow", u"JSON", None))
         self.pushButton_12.setText(QCoreApplication.translate("MainWindow", u".xlsx", None))

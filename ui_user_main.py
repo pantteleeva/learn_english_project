@@ -18,7 +18,10 @@ from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
 from PySide6.QtWidgets import (QApplication, QFrame, QGridLayout, QHBoxLayout,
     QLabel, QMainWindow, QPushButton, QSizePolicy,
     QSpacerItem, QTextEdit, QVBoxLayout, QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:  # иконки не загрузятся, но окно откроется
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -210,7 +213,7 @@ class Ui_MainWindow(object):
         self.textEdit.setObjectName(u"textEdit")
         self.textEdit.setStyleSheet(u"QTextEdit#textEdit {\n"
 "    font-family: \"Inter\", sans-serif;\n"
-"    font-size: 11pt;\n"
+"    font-size: 14pt;\n"
 "    color: #2B1114; \n"
 "    background-color: #FFFFFF;\n"
 "    border: 1px solid #EBD6D8; \n"
@@ -265,6 +268,26 @@ class Ui_MainWindow(object):
 
         self.verticalLayout.addWidget(self.pushButton_8)
 
+        self.pushButton_listen = QPushButton(self.frame_2)
+        self.pushButton_listen.setObjectName(u"pushButton_listen")
+        self.pushButton_listen.setStyleSheet(u"QPushButton {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    font-weight: bold;\n"
+"    color: #9B1C1C; \n"
+"    background-color: #FDECEC;\n"
+"    border: 2px solid #9B1C1C;\n"
+"    border-radius: 12px;\n"
+"    padding: 6px 16px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #FAD1D1;\n"
+"}\n"
+"")
+
+        self.verticalLayout.addWidget(self.pushButton_listen)
+
         self.pushButton_7 = QPushButton(self.frame_2)
         self.pushButton_7.setObjectName(u"pushButton_7")
         self.pushButton_7.setStyleSheet(u"QPushButton#pushButton_7{\n"
@@ -311,6 +334,9 @@ class Ui_MainWindow(object):
         self.textEdit_2 = QTextEdit(self.centralwidget)
         self.textEdit_2.setObjectName(u"textEdit_2")
         self.textEdit_2.setStyleSheet(u"QTextEdit#textEdit_2 {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 14pt;\n"
+"    color: #2B1114;\n"
 "    background-color: #FFFFFF;\n"
 "    border: 1px solid #EBD6D8; \n"
 "    border-radius: 16px;\n"
@@ -355,6 +381,23 @@ class Ui_MainWindow(object):
         self.frame_3.setFrameShape(QFrame.Shape.StyledPanel)
         self.frame_3.setFrameShadow(QFrame.Shadow.Raised)
 
+        self.verticalLayout_rule = QVBoxLayout(self.frame_3)
+        self.verticalLayout_rule.setObjectName(u"verticalLayout_rule")
+        self.verticalLayout_rule.setContentsMargins(12, 10, 12, 10)
+        self.textEdit_rule = QTextEdit(self.frame_3)
+        self.textEdit_rule.setObjectName(u"textEdit_rule")
+        self.textEdit_rule.setReadOnly(True)
+        self.textEdit_rule.setFrameShape(QFrame.Shape.NoFrame)
+        self.textEdit_rule.setStyleSheet(u"QTextEdit#textEdit_rule {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 13pt;\n"
+"    color: #2B1114;\n"
+"    background-color: transparent;\n"
+"    border: none;\n"
+"}")
+
+        self.verticalLayout_rule.addWidget(self.textEdit_rule)
+
         self.verticalLayout_3.addWidget(self.frame_3)
 
 
@@ -386,6 +429,8 @@ class Ui_MainWindow(object):
         self.textEdit.setPlaceholderText(QCoreApplication.translate("MainWindow", u"\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0438\u043b\u0438 \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u0435 \u0442\u0435\u043a\u0441\u0442", None))
         self.pushButton_9.setText(QCoreApplication.translate("MainWindow", u"\u0417\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044c \u0438\u0437 \u0444\u0430\u0439\u043b\u0430", None))
         self.pushButton_8.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0447\u0438\u0441\u0442\u0438\u0442\u044c", None))
+        self.pushButton_listen.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u043e\u0441\u043b\u0443\u0448\u0430\u0442\u044c", None))
+        self.textEdit_rule.setPlaceholderText(QCoreApplication.translate("MainWindow", u"\u0417\u0434\u0435\u0441\u044c \u043f\u043e\u044f\u0432\u0438\u0442\u0441\u044f \u043f\u0440\u0430\u0432\u0438\u043b\u043e \u0434\u043b\u044f \u043d\u0430\u0439\u0434\u0435\u043d\u043d\u044b\u0445 \u043e\u0448\u0438\u0431\u043e\u043a", None))
         self.pushButton_7.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u041d\u0430\u0439\u0434\u0435\u043d\u043d\u044b\u0435 \u043e\u0448\u0438\u0431\u043a\u0438:", None))
         self.label_4.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u0430\u0432\u0438\u043b\u043e:", None))
