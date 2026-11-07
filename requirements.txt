@@ -1,5 +1,0 @@
-PySide6
-SQLAlchemy>=2.0
-PyMySQL
-argon2-cffi
-bcrypt

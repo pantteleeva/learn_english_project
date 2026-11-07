@@ -168,6 +168,30 @@ def change_password(user_id: int, new_password: str):
     return None
 
 
+def find_user_for_reset(value: str):
+    with SessionLocal() as session:
+        row = session.execute(
+            text("SELECT id, login, email, full_name FROM `user` "
+                 "WHERE (login = :v OR email = :v) AND status = 'active' AND deleted_at IS NULL LIMIT 1"),
+            {"v": value},
+        ).mappings().first()
+    return dict(row) if row else None
+
+
+def reset_password_after_recovery(user_id: int, new_password: str):
+    err = validate_password_strength(new_password)
+    if err:
+        return err
+    with SessionLocal.begin() as session:
+        session.execute(
+            text("UPDATE `user` SET password_hash = :h, must_change_password = 0, failed_attempts = 0, "
+                 "locked_until = NULL WHERE id = :id"),
+            {"h": hash_password(new_password), "id": user_id},
+        )
+        write_audit(session, user_id, "password_recovery", "user")
+    return None
+
+
 def registration_conflict(login: str, email: str):
     with SessionLocal() as session:
         busy = session.execute(

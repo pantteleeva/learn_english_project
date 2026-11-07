@@ -8,6 +8,7 @@ import app_logging
 
 
 def describe(exc):
+    """(код, короткое объяснение) - аналоги «503» и «500» для настольного приложения."""
     text = f"{type(exc).__name__} {exc}"
     if any(w in text for w in ("OperationalError", "Can't connect", "2003", "2013", "Lost connection", "gone away")):
         return "E503", "Нет связи с базой данных. Проверьте, что сервер MySQL запущен и параметры подключения в db.py верны."
