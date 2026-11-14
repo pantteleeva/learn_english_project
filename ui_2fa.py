@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-
-################################################################################
-## Form generated from reading UI file '2fa.ui'
-##
-## Created by: Qt User Interface Compiler version 6.11.2
-##
-## WARNING! All changes made in this file will be lost when recompiling UI file!
-################################################################################
-
 from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
     QMetaObject, QObject, QPoint, QRect,
     QSize, QTime, QUrl, Qt)
@@ -74,7 +64,6 @@ class Ui_MainWindow(object):
         self.label_2.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.verticalLayout.addWidget(self.label_2)
-
 
         self.verticalLayout_2.addLayout(self.verticalLayout)
 
@@ -157,12 +146,33 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_3.addWidget(self.pushButton_2)
 
+        self.pushButton_resend = QPushButton(self.frame)
+        self.pushButton_resend.setObjectName(u"pushButton_resend")
+        self.pushButton_resend.setStyleSheet(u"QPushButton {\n"
+"    font-family: \"Inter\";\n"
+"    font-size: 12pt;\n"
+"    font-weight: bold;\n"
+"    background-color: #FDECEC;\n"
+"    color: #9B1C1C; \n"
+"    border: none;\n"
+"    border-radius: 20px; \n"
+"    padding: 10px 24px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #FAD1D1; \n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #E6B8B8;\n"
+"}\n"
+"")
+
+        self.verticalLayout_3.addWidget(self.pushButton_resend)
 
         self.verticalLayout_2.addLayout(self.verticalLayout_3)
 
-
         self.gridLayout.addLayout(self.verticalLayout_2, 0, 0, 1, 1)
-
 
         self.gridLayout_2.addWidget(self.frame, 1, 1, 1, 1)
 
@@ -179,15 +189,12 @@ class Ui_MainWindow(object):
         self.retranslateUi(MainWindow)
 
         QMetaObject.connectSlotsByName(MainWindow)
-    # setupUi
 
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"\u041a\u043e\u0434 \u043f\u043e\u0434\u0442\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u044f", None))
         self.label.setText(QCoreApplication.translate("MainWindow", u"\u041a\u043e\u0434 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u044f", None))
         self.label_2.setText(QCoreApplication.translate("MainWindow", u"\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043e\u0434\u043d\u043e\u0440\u0430\u0437\u043e\u0432\u044b\u0439 \u043a\u043e\u0434", None))
-        self.lineEdit.setText(QCoreApplication.translate("MainWindow", u"6 \u0446\u0438\u0444\u0440", None))
-        self.lineEdit.setPlaceholderText(QCoreApplication.translate("MainWindow", u"\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043b\u043e\u0433\u0438\u043d", None))
+        self.lineEdit.setPlaceholderText(QCoreApplication.translate("MainWindow", u"6 \u0446\u0438\u0444\u0440", None))
         self.pushButton.setText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u0442\u044c", None))
+        self.pushButton_resend.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0442\u043f\u0440\u0430\u0432\u0438\u0442\u044c \u043a\u043e\u0434 \u0435\u0449\u0451 \u0440\u0430\u0437", None))
         self.pushButton_2.setText(QCoreApplication.translate("MainWindow", u"\u041d\u0430\u0437\u0430\u0434", None))
-    # retranslateUi
-
