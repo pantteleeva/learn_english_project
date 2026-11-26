@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-
-################################################################################
-## Form generated from reading UI file 'admin_api.ui'
-##
-## Created by: Qt User Interface Compiler version 6.11.2
-##
-## WARNING! All changes made in this file will be lost when recompiling UI file!
-################################################################################
-
 from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
     QMetaObject, QObject, QPoint, QRect,
     QSize, QTime, QUrl, Qt)
@@ -18,7 +8,10 @@ from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
 from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QHBoxLayout,
     QLabel, QLineEdit, QMainWindow, QPushButton,
     QSizePolicy, QSpacerItem, QVBoxLayout, QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -205,7 +198,6 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout.addWidget(self.pushButton_6)
 
-
         self.horizontalLayout_2.addLayout(self.horizontalLayout)
 
         self.label_6 = QLabel(self.frame)
@@ -237,9 +229,7 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_2.addWidget(self.pushButton)
 
-
         self.verticalLayout_6.addLayout(self.horizontalLayout_2)
-
 
         self.verticalLayout_12.addWidget(self.frame)
 
@@ -307,8 +297,39 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_5.addWidget(self.lineEdit_2)
 
-
         self.verticalLayout_10.addLayout(self.verticalLayout_5)
+
+        self.verticalLayout_check = QVBoxLayout()
+        self.verticalLayout_check.setObjectName(u"verticalLayout_check")
+        self.label_check = QLabel(self.frame_2)
+        self.label_check.setObjectName(u"label_check")
+        self.label_check.setStyleSheet(u"QLabel {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    color: #9B1C1C;\n"
+"    background-color: none;\n"
+"    border: none;\n"
+"    padding: 6px 12px;\n"
+"	font-weight: bold;\n"
+"}")
+
+        self.verticalLayout_check.addWidget(self.label_check)
+
+        self.lineEdit_check = QLineEdit(self.frame_2)
+        self.lineEdit_check.setObjectName(u"lineEdit_check")
+        self.lineEdit_check.setStyleSheet(u"QLineEdit{\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    color: #1A1A1A;\n"
+"    background-color: #FFFFFF;\n"
+"    border: 1px solid #9B1C1C;\n"
+"    border-radius: 10px;\n"
+"    padding: 6px 12px;\n"
+"}")
+
+        self.verticalLayout_check.addWidget(self.lineEdit_check)
+
+        self.verticalLayout_10.addLayout(self.verticalLayout_check)
 
         self.verticalLayout_7 = QVBoxLayout()
         self.verticalLayout_7.setObjectName(u"verticalLayout_7")
@@ -339,7 +360,6 @@ class Ui_MainWindow(object):
 "}")
 
         self.verticalLayout_7.addWidget(self.lineEdit_3)
-
 
         self.verticalLayout_10.addLayout(self.verticalLayout_7)
 
@@ -375,7 +395,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_8.addWidget(self.lineEdit_4)
 
-
         self.horizontalLayout_5.addLayout(self.verticalLayout_8)
 
         self.verticalLayout_9 = QVBoxLayout()
@@ -408,9 +427,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_9.addWidget(self.lineEdit_5)
 
-
         self.horizontalLayout_5.addLayout(self.verticalLayout_9)
-
 
         self.verticalLayout_10.addLayout(self.horizontalLayout_5)
 
@@ -435,9 +452,28 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_10.addWidget(self.pushButton_14)
 
+        self.pushButton_save = QPushButton(self.frame_2)
+        self.pushButton_save.setObjectName(u"pushButton_save")
+        self.pushButton_save.setStyleSheet(u"QPushButton {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    font-weight: bold;\n"
+"    color: #9B1C1C; \n"
+"    background-color: #FDECEC;\n"
+"    border: 2px solid #9B1C1C;\n"
+"    border-radius: 12px;\n"
+"    padding: 6px 16px;\n"
+"}\n"
+"\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #FAD1D1;\n"
+"}\n"
+"")
+
+        self.verticalLayout_10.addWidget(self.pushButton_save)
 
         self.verticalLayout_11.addLayout(self.verticalLayout_10)
-
 
         self.horizontalLayout_6.addWidget(self.frame_2)
 
@@ -513,7 +549,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout.addWidget(self.comboBox_2)
 
-
         self.verticalLayout_3.addLayout(self.verticalLayout)
 
         self.verticalLayout_2 = QVBoxLayout()
@@ -560,7 +595,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_2.addWidget(self.comboBox_3)
 
-
         self.verticalLayout_3.addLayout(self.verticalLayout_2)
 
         self.horizontalLayout_3 = QHBoxLayout()
@@ -592,7 +626,6 @@ class Ui_MainWindow(object):
 "}")
 
         self.horizontalLayout_3.addWidget(self.label_8)
-
 
         self.verticalLayout_3.addLayout(self.horizontalLayout_3)
 
@@ -640,18 +673,13 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_4.addWidget(self.pushButton_13)
 
-
         self.verticalLayout_3.addLayout(self.horizontalLayout_4)
-
 
         self.verticalLayout_4.addLayout(self.verticalLayout_3)
 
-
         self.horizontalLayout_6.addWidget(self.frame_3)
 
-
         self.verticalLayout_12.addLayout(self.horizontalLayout_6)
-
 
         self.verticalLayout_13.addLayout(self.verticalLayout_12)
 
@@ -660,7 +688,6 @@ class Ui_MainWindow(object):
         self.retranslateUi(MainWindow)
 
         QMetaObject.connectSlotsByName(MainWindow)
-    # setupUi
 
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"API", None))
@@ -676,10 +703,12 @@ class Ui_MainWindow(object):
         self.label_6.setText(QCoreApplication.translate("MainWindow", u"login", None))
         self.pushButton.setText(QCoreApplication.translate("MainWindow", u"\u0412\u044b\u0439\u0442\u0438", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u0412\u043d\u0435\u0448\u043d\u0435\u0435 API", None))
+        self.label_check.setText(QCoreApplication.translate("MainWindow", u"\u0410\u0434\u0440\u0435\u0441 API \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u0442\u0435\u043a\u0441\u0442\u0430", None))
         self.label_9.setText(QCoreApplication.translate("MainWindow", u"\u0410\u0434\u0440\u0435\u0441 API", None))
         self.label_10.setText(QCoreApplication.translate("MainWindow", u"\u041a\u043b\u044e\u0447 API", None))
         self.label_11.setText(QCoreApplication.translate("MainWindow", u"\u0422\u0430\u0439\u043c\u0430\u0443\u0442, \u0441", None))
         self.label_12.setText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u0432\u0442\u043e\u0440\u043e\u0432", None))
+        self.pushButton_save.setText(QCoreApplication.translate("MainWindow", u"\u0421\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u044c \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438", None))
         self.pushButton_14.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435", None))
         self.label_2.setText(QCoreApplication.translate("MainWindow", u"\u041a\u0435\u0448 API", None))
         self.label_4.setText(QCoreApplication.translate("MainWindow", u"\u0421\u0440\u043e\u043a \u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f", None))
@@ -688,5 +717,3 @@ class Ui_MainWindow(object):
         self.label_8.setText("")
         self.pushButton_12.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0447\u0438\u0441\u0442\u0438\u0442\u044c \u043a\u0435\u0448", None))
         self.pushButton_13.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0431\u043d\u043e\u0432\u0438\u0442\u044c \u0438\u0437 API", None))
-    # retranslateUi
-
