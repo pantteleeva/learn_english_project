@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-
-################################################################################
-## Form generated from reading UI file 'admin_export.ui'
-##
-## Created by: Qt User Interface Compiler version 6.11.2
-##
-## WARNING! All changes made in this file will be lost when recompiling UI file!
-################################################################################
-
 from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
     QMetaObject, QObject, QPoint, QRect,
     QSize, QTime, QUrl, Qt)
@@ -23,7 +13,7 @@ class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
         if not MainWindow.objectName():
             MainWindow.setObjectName(u"MainWindow")
-        MainWindow.resize(552, 542)
+        MainWindow.resize(552, 740)
         MainWindow.setStyleSheet(u"background-color: #FDECEC;")
         self.centralwidget = QWidget(MainWindow)
         self.centralwidget.setObjectName(u"centralwidget")
@@ -110,9 +100,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_6.addWidget(self.comboBox_2)
 
-
         self.verticalLayout_4.addLayout(self.verticalLayout_6)
-
 
         self.verticalLayout_7.addLayout(self.verticalLayout_4)
 
@@ -214,12 +202,84 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_4.addWidget(self.pushButton_12)
 
-
         self.verticalLayout_5.addLayout(self.horizontalLayout_4)
-
 
         self.verticalLayout_7.addLayout(self.verticalLayout_5)
 
+        self.verticalLayout_imp = QVBoxLayout()
+        self.verticalLayout_imp.setObjectName(u"verticalLayout_imp")
+        self.label_imp = QLabel(self.frame_3)
+        self.label_imp.setObjectName(u"label_imp")
+        self.label_imp.setStyleSheet(u"QLabel {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    color: #9B1C1C;\n"
+"    background-color: none;\n"
+"    border: none;\n"
+"    padding: 6px 12px;\n"
+"	font-weight: bold;\n"
+"}")
+
+        self.verticalLayout_imp.addWidget(self.label_imp)
+
+        self.horizontalLayout_imp = QHBoxLayout()
+        self.horizontalLayout_imp.setObjectName(u"horizontalLayout_imp")
+        self.lineEdit_imp = QLineEdit(self.frame_3)
+        self.lineEdit_imp.setObjectName(u"lineEdit_imp")
+        self.lineEdit_imp.setStyleSheet(u"QLineEdit{\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    color: #1A1A1A;\n"
+"    background-color: #FFFFFF;\n"
+"    border: 1px solid #9B1C1C;\n"
+"    border-radius: 10px;\n"
+"    padding: 6px 12px;\n"
+"}")
+
+        self.horizontalLayout_imp.addWidget(self.lineEdit_imp)
+
+        self.pushButton_imp_choose = QPushButton(self.frame_3)
+        self.pushButton_imp_choose.setObjectName(u"pushButton_imp_choose")
+        self.pushButton_imp_choose.setStyleSheet(u"QPushButton {\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    font-weight: bold;\n"
+"    color: #9B1C1C; \n"
+"    background-color: #FDECEC;\n"
+"    border: 2px solid #9B1C1C;\n"
+"    border-radius: 12px;\n"
+"    padding: 6px 16px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #FAD1D1;\n"
+"}\n"
+"")
+
+        self.horizontalLayout_imp.addWidget(self.pushButton_imp_choose)
+
+        self.verticalLayout_imp.addLayout(self.horizontalLayout_imp)
+
+        self.pushButton_imp = QPushButton(self.frame_3)
+        self.pushButton_imp.setObjectName(u"pushButton_imp")
+        self.pushButton_imp.setStyleSheet(u"QPushButton{\n"
+"    font-family: \"Inter\", sans-serif;\n"
+"    font-size: 10pt;\n"
+"    font-weight: bold;\n"
+"    color: white; \n"
+"    background-color: #9B1C1C;\n"
+"    border: 2px solid #9B1C1C ;\n"
+"    border-radius: 12px;\n"
+"    padding: 6px 16px;\n"
+"}\n"
+"QPushButton:hover {\n"
+"    background-color: #FAD1D1;\n"
+"}")
+        self.pushButton_imp.setInputMethodHints(Qt.InputMethodHint.ImhPreferLatin)
+
+        self.verticalLayout_imp.addWidget(self.pushButton_imp)
+
+        self.verticalLayout_8.addLayout(self.verticalLayout_imp)
 
         self.verticalLayout_8.addLayout(self.verticalLayout_7)
 
@@ -278,9 +338,7 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout.addWidget(self.pushButton_19)
 
-
         self.verticalLayout_2.addLayout(self.horizontalLayout)
-
 
         self.verticalLayout_3.addLayout(self.verticalLayout_2)
 
@@ -303,12 +361,9 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_3.addWidget(self.pushButton_13)
 
-
         self.verticalLayout_8.addLayout(self.verticalLayout_3)
 
-
         self.verticalLayout_13.addLayout(self.verticalLayout_8)
-
 
         self.verticalLayout.addWidget(self.frame_3)
 
@@ -317,19 +372,20 @@ class Ui_MainWindow(object):
         self.retranslateUi(MainWindow)
 
         QMetaObject.connectSlotsByName(MainWindow)
-    # setupUi
 
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442", None))
-        self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442 \u0434\u0430\u043d\u043d\u044b\u0445", None))
+        self.label_imp.setText(QCoreApplication.translate("MainWindow", u"\u0418\u043c\u043f\u043e\u0440\u0442 \u0438\u0437 \u0444\u0430\u0439\u043b\u0430", None))
+        self.lineEdit_imp.setPlaceholderText(QCoreApplication.translate("MainWindow", u"\u0424\u0430\u0439\u043b .csv, .json, .xlsx \u0438\u043b\u0438 .zip", None))
+        self.pushButton_imp_choose.setText(QCoreApplication.translate("MainWindow", u"\u0412\u044b\u0431\u0440\u0430\u0442\u044c...", None))
+        self.pushButton_imp.setText(QCoreApplication.translate("MainWindow", u"\u0418\u043c\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c", None))
+        self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u0418\u043c\u043f\u043e\u0440\u0442 \u0438 \u044d\u043a\u0441\u043f\u043e\u0440\u0442 \u0434\u0430\u043d\u043d\u044b\u0445", None))
         self.label_7.setText(QCoreApplication.translate("MainWindow", u"\u0414\u0430\u043d\u043d\u044b\u0435", None))
         self.label_8.setText(QCoreApplication.translate("MainWindow", u"\u0424\u0430\u0439\u043b", None))
-        self.pushButton_9.setText(QCoreApplication.translate("MainWindow", u"CVG", None))
+        self.pushButton_9.setText(QCoreApplication.translate("MainWindow", u"CSV", None))
         self.pushButton_10.setText(QCoreApplication.translate("MainWindow", u"PDF", None))
         self.pushButton_11.setText(QCoreApplication.translate("MainWindow", u"JSON", None))
         self.pushButton_12.setText(QCoreApplication.translate("MainWindow", u".xlsx", None))
         self.label_9.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0443\u0442\u044c \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f", None))
         self.pushButton_19.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0431\u0437\u043e\u0440...", None))
         self.pushButton_13.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c", None))
-    # retranslateUi
-

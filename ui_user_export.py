@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-
-################################################################################
-## Form generated from reading UI file 'user_export.ui'
-##
-## Created by: Qt User Interface Compiler version 6.11.2
-##
-## WARNING! All changes made in this file will be lost when recompiling UI file!
-################################################################################
-
 from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
     QMetaObject, QObject, QPoint, QRect,
     QSize, QTime, QUrl, Qt)
@@ -160,12 +150,9 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_4.addWidget(self.pushButton_12)
 
-
         self.verticalLayout_5.addLayout(self.horizontalLayout_4)
 
-
         self.verticalLayout_4.addLayout(self.verticalLayout_5)
-
 
         self.verticalLayout_6.addLayout(self.verticalLayout_4)
 
@@ -224,9 +211,7 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout.addWidget(self.pushButton_19)
 
-
         self.verticalLayout_2.addLayout(self.horizontalLayout)
-
 
         self.verticalLayout_3.addLayout(self.verticalLayout_2)
 
@@ -249,12 +234,9 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_3.addWidget(self.pushButton_13)
 
-
         self.verticalLayout_6.addLayout(self.verticalLayout_3)
 
-
         self.verticalLayout_7.addLayout(self.verticalLayout_6)
-
 
         self.verticalLayout.addWidget(self.frame_3)
 
@@ -263,18 +245,15 @@ class Ui_MainWindow(object):
         self.retranslateUi(MainWindow)
 
         QMetaObject.connectSlotsByName(MainWindow)
-    # setupUi
 
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442 \u0434\u0430\u043d\u043d\u044b\u0445", None))
         self.label_8.setText(QCoreApplication.translate("MainWindow", u"\u0424\u0430\u0439\u043b", None))
-        self.pushButton_9.setText(QCoreApplication.translate("MainWindow", u"CVG", None))
+        self.pushButton_9.setText(QCoreApplication.translate("MainWindow", u"CSV", None))
         self.pushButton_10.setText(QCoreApplication.translate("MainWindow", u"PDF", None))
         self.pushButton_11.setText(QCoreApplication.translate("MainWindow", u"JSON", None))
         self.pushButton_12.setText(QCoreApplication.translate("MainWindow", u".xlsx", None))
         self.label_9.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0443\u0442\u044c \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f", None))
         self.pushButton_19.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0431\u0437\u043e\u0440...", None))
         self.pushButton_13.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c", None))
-    # retranslateUi
-
