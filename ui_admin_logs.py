@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-
-################################################################################
-## Form generated from reading UI file 'admin_logs.ui'
-##
-## Created by: Qt User Interface Compiler version 6.11.2
-##
-## WARNING! All changes made in this file will be lost when recompiling UI file!
-################################################################################
-
 from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
     QMetaObject, QObject, QPoint, QRect,
     QSize, QTime, QUrl, Qt)
@@ -19,7 +9,10 @@ from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QHBoxLayout,
     QHeaderView, QLabel, QMainWindow, QPushButton,
     QSizePolicy, QSpacerItem, QTableView, QVBoxLayout,
     QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -203,7 +196,6 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout.addWidget(self.pushButton_6)
 
-
         self.horizontalLayout_2.addLayout(self.horizontalLayout)
 
         self.label_6 = QLabel(self.frame)
@@ -235,9 +227,7 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_2.addWidget(self.pushButton)
 
-
         self.verticalLayout_6.addLayout(self.horizontalLayout_2)
-
 
         self.verticalLayout_7.addWidget(self.frame)
 
@@ -292,7 +282,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout.addWidget(self.comboBox)
 
-
         self.horizontalLayout_3.addLayout(self.verticalLayout)
 
         self.verticalLayout_2 = QVBoxLayout()
@@ -338,7 +327,6 @@ class Ui_MainWindow(object):
 "}")
 
         self.verticalLayout_2.addWidget(self.comboBox_2)
-
 
         self.horizontalLayout_3.addLayout(self.verticalLayout_2)
 
@@ -386,7 +374,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_3.addWidget(self.comboBox_3)
 
-
         self.horizontalLayout_3.addLayout(self.verticalLayout_3)
 
         self.verticalLayout_4 = QVBoxLayout()
@@ -433,9 +420,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_4.addWidget(self.comboBox_4)
 
-
         self.horizontalLayout_3.addLayout(self.verticalLayout_4)
-
 
         self.horizontalLayout_5.addLayout(self.horizontalLayout_3)
 
@@ -479,9 +464,7 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_4.addWidget(self.pushButton_8)
 
-
         self.horizontalLayout_5.addLayout(self.horizontalLayout_4)
-
 
         self.verticalLayout_7.addLayout(self.horizontalLayout_5)
 
@@ -576,9 +559,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_5.addWidget(self.pushButton_12)
 
-
         self.verticalLayout_7.addLayout(self.verticalLayout_5)
-
 
         self.verticalLayout_8.addLayout(self.verticalLayout_7)
 
@@ -587,7 +568,6 @@ class Ui_MainWindow(object):
         self.retranslateUi(MainWindow)
 
         QMetaObject.connectSlotsByName(MainWindow)
-    # setupUi
 
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"\u0416\u0443\u0440\u043d\u0430\u043b\u044b", None))
@@ -609,5 +589,3 @@ class Ui_MainWindow(object):
         self.pushButton_7.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u0438\u043c\u0435\u043d\u0438\u0442\u044c", None))
         self.pushButton_8.setText(QCoreApplication.translate("MainWindow", u"\u0421\u0431\u0440\u043e\u0441\u0438\u0442\u044c", None))
         self.pushButton_12.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442", None))
-    # retranslateUi
-

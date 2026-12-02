@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-
-################################################################################
-## Form generated from reading UI file 'admin_main.ui'
-##
-## Created by: Qt User Interface Compiler version 6.11.2
-##
-## WARNING! All changes made in this file will be lost when recompiling UI file!
-################################################################################
-
 from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
     QMetaObject, QObject, QPoint, QRect,
     QSize, QTime, QUrl, Qt)
@@ -19,7 +9,10 @@ from PySide6.QtWidgets import (QApplication, QFrame, QGridLayout, QHBoxLayout,
     QHeaderView, QLabel, QMainWindow, QPushButton,
     QSizePolicy, QSpacerItem, QTableView, QVBoxLayout,
     QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -203,7 +196,6 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout.addWidget(self.pushButton_6)
 
-
         self.horizontalLayout_2.addLayout(self.horizontalLayout)
 
         self.label_6 = QLabel(self.frame)
@@ -235,9 +227,7 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_2.addWidget(self.pushButton)
 
-
         self.verticalLayout_3.addLayout(self.horizontalLayout_2)
-
 
         self.verticalLayout_7.addWidget(self.frame)
 
@@ -282,9 +272,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout.addWidget(self.label_7)
 
-
         self.gridLayout_2.addLayout(self.verticalLayout, 0, 0, 1, 1)
-
 
         self.horizontalLayout_3.addWidget(self.frame_2)
 
@@ -327,9 +315,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_2.addWidget(self.label_8)
 
-
         self.gridLayout_3.addLayout(self.verticalLayout_2, 0, 0, 1, 1)
-
 
         self.horizontalLayout_3.addWidget(self.frame_3)
 
@@ -372,12 +358,9 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_4.addWidget(self.label_10)
 
-
         self.gridLayout_5.addLayout(self.verticalLayout_4, 0, 0, 1, 1)
 
-
         self.horizontalLayout_3.addWidget(self.frame_5)
-
 
         self.verticalLayout_7.addLayout(self.horizontalLayout_3)
 
@@ -413,6 +396,19 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_4.addWidget(self.frame_7)
 
+        self.frame_8 = QFrame(self.centralwidget)
+        self.frame_8.setObjectName(u"frame_8")
+        self.frame_8.setMinimumSize(QSize(0, 250))
+        self.frame_8.setMaximumSize(QSize(16777215, 250))
+        self.frame_8.setStyleSheet(u"QFrame#frame_8 {\n"
+"    background-color: #FFFFFF;\n"
+"    border: 1px solid #EBD6D8; \n"
+"    border-radius: 16px;\n"
+"}")
+        self.frame_8.setFrameShape(QFrame.Shape.StyledPanel)
+        self.frame_8.setFrameShadow(QFrame.Shadow.Raised)
+
+        self.horizontalLayout_4.addWidget(self.frame_8)
 
         self.verticalLayout_6.addLayout(self.horizontalLayout_4)
 
@@ -508,12 +504,9 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_5.addWidget(self.pushButton_7)
 
-
         self.verticalLayout_6.addLayout(self.verticalLayout_5)
 
-
         self.verticalLayout_7.addLayout(self.verticalLayout_6)
-
 
         self.verticalLayout_8.addLayout(self.verticalLayout_7)
 
@@ -522,7 +515,6 @@ class Ui_MainWindow(object):
         self.retranslateUi(MainWindow)
 
         QMetaObject.connectSlotsByName(MainWindow)
-    # setupUi
 
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"\u0413\u043b\u0430\u0432\u043d\u0430\u044f", None))
@@ -541,8 +533,6 @@ class Ui_MainWindow(object):
         self.label_7.setText(QCoreApplication.translate("MainWindow", u"TextLabel", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u043e\u0432\u0435\u0440\u043e\u043a \u0437\u0430 \u0441\u0443\u0442\u043a\u0438", None))
         self.label_8.setText(QCoreApplication.translate("MainWindow", u"TextLabel", None))
-        self.label_5.setText(QCoreApplication.translate("MainWindow", u"\u0418\u0441\u043f\u043e\u0440\u0442\u043e\u0432 \u0437\u0430 \u043c\u0435\u0441\u044f\u0446", None))
+        self.label_5.setText(QCoreApplication.translate("MainWindow", u"\u042d\u043a\u0441\u043f\u043e\u0440\u0442\u043e\u0432 \u0437\u0430 \u043c\u0435\u0441\u044f\u0446", None))
         self.label_10.setText(QCoreApplication.translate("MainWindow", u"TextLabel", None))
         self.pushButton_7.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0431\u043d\u043e\u0432\u0438\u0442\u044c", None))
-    # retranslateUi
-
