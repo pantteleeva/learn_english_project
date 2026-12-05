@@ -1,0 +1,599 @@
+﻿type;content;correct_answer;rule;difficulty;explanation
+insert_letter;bel__ve (верить);ie;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: believe.
+choose;believe / beleive;believe;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: believe.
+fix_error;beleive;believe;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: believe.
+insert_letter;rec__ve (получать);ei;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: receive.
+choose;recieve / receive;receive;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: receive.
+fix_error;recieve;receive;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: receive.
+insert_letter;ach__ve (достигать);ie;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: achieve.
+choose;acheive / achieve;achieve;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: achieve.
+fix_error;acheive;achieve;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: achieve.
+insert_letter;f__ld (поле);ie;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: field.
+choose;field / feild;field;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: field.
+fix_error;feild;field;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: field.
+insert_letter;p__ce (кусок);ie;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: piece.
+choose;piece / peice;piece;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: piece.
+fix_error;peice;piece;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: piece.
+insert_letter;c__ling (потолок);ei;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: ceiling.
+choose;cieling / ceiling;ceiling;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: ceiling.
+fix_error;cieling;ceiling;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: ceiling.
+insert_letter;dec__ve (обманывать);ei;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: deceive.
+choose;decieve / deceive;deceive;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: deceive.
+fix_error;decieve;deceive;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: deceive.
+insert_letter;rel__f (облегчение);ie;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: relief.
+choose;releif / relief;relief;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: relief.
+fix_error;releif;relief;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: relief.
+insert_letter;th__f (вор);ie;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: thief.
+choose;thief / theif;thief;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: thief.
+fix_error;theif;thief;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: thief.
+insert_letter;br__f (краткий);ie;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: brief.
+choose;brief / breif;brief;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: brief.
+fix_error;breif;brief;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: brief.
+insert_letter;rec__pt (квитанция, чек);ei;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: receipt.
+choose;receipt / reciept;receipt;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: receipt.
+fix_error;reciept;receipt;I перед E;1;Обычно пишем «ie», но после буквы c — «ei» (i before e, except after c). Правильно: receipt.
+insert_letter;mak_ng (делая, создавая);i;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: making.
+choose;makeing / making;making;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: making.
+fix_error;makeing;making;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: making.
+insert_letter;hop_ng (надеясь);i;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: hoping.
+choose;hopeing / hoping;hoping;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: hoping.
+fix_error;hopeing;hoping;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: hoping.
+insert_letter;writ_ng (написание, письмо);i;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: writing.
+choose;writing / writeing;writing;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: writing.
+fix_error;writeing;writing;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: writing.
+insert_letter;arriv_ng (прибывая);i;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: arriving.
+choose;arriving / arriveing;arriving;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: arriving.
+fix_error;arriveing;arriving;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: arriving.
+insert_letter;us_ng (используя);i;Немая e и суффиксы;1;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: using.
+choose;using / useing;using;Немая e и суффиксы;1;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: using.
+fix_error;useing;using;Немая e и суффиксы;1;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: using.
+insert_letter;hop_ful (полный надежды);e;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: hopeful.
+choose;hopful / hopeful;hopeful;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: hopeful.
+fix_error;hopful;hopeful;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: hopeful.
+insert_letter;car_ful (осторожный);e;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: careful.
+choose;careful / carful;careful;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: careful.
+fix_error;carful;careful;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: careful.
+insert_letter;lov_ly (прекрасный, милый);e;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: lovely.
+choose;lovly / lovely;lovely;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: lovely.
+fix_error;lovly;lovely;Немая e и суффиксы;2;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: lovely.
+insert_letter;achiev_ment (достижение);e;Немая e и суффиксы;3;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: achievement.
+choose;achievment / achievement;achievement;Немая e и суффиксы;3;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: achievement.
+fix_error;achievment;achievement;Немая e и суффиксы;3;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: achievement.
+insert_letter;manag_ment (управление);e;Немая e и суффиксы;3;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: management.
+choose;managment / management;management;Немая e и суффиксы;3;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: management.
+fix_error;managment;management;Немая e и суффиксы;3;Немая e отпадает перед суффиксом на гласную (-ing) и сохраняется перед суффиксом на согласную (-ful, -ly, -ment). Правильно: management.
+insert_letter;happ_ness (счастье);i;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: happiness."
+choose;happyness / happiness;happiness;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: happiness."
+fix_error;happyness;happiness;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: happiness."
+insert_letter;carr__d (нёс);ie;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: carried."
+choose;carried / carryed;carried;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: carried."
+fix_error;carryed;carried;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: carried."
+insert_letter;tr__s (пытается);ie;Y меняется на I;1;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: tries."
+choose;tryes / tries;tries;Y меняется на I;1;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: tries."
+fix_error;tryes;tries;Y меняется на I;1;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: tries."
+insert_letter;eas_ly (легко);i;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: easily."
+choose;easyly / easily;easily;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: easily."
+fix_error;easyly;easily;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: easily."
+insert_letter;beaut_ful (красивый);i;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: beautiful."
+choose;beautyful / beautiful;beautiful;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: beautiful."
+fix_error;beautyful;beautiful;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: beautiful."
+insert_letter;stud__s (учёба);ie;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: studies."
+choose;studyes / studies;studies;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: studies."
+fix_error;studyes;studies;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: studies."
+insert_letter;heav__r (тяжелее);ie;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: heavier."
+choose;heavier / heavyer;heavier;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: heavier."
+fix_error;heavyer;heavier;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: heavier."
+insert_letter;luck_ly (к счастью);i;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: luckily."
+choose;luckyly / luckily;luckily;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: luckily."
+fix_error;luckyly;luckily;Y меняется на I;2;"После согласной y меняется на i перед суффиксом (-ness, -ed, -es, -ly, -ful, -er); перед -ing y остаётся. Правильно: luckily."
+insert_letter;sto__ing (останавливаясь);pp;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: stopping.
+choose;stopping / stoping;stopping;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: stopping.
+fix_error;stoping;stopping;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: stopping.
+insert_letter;begi__ing (начало);nn;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: beginning.
+choose;begining / beginning;beginning;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: beginning.
+fix_error;begining;beginning;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: beginning.
+insert_letter;o__urred (произошёл);cc;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: occurred.
+choose;ocurred / occurred;occurred;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: occurred.
+fix_error;ocurred;occurred;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: occurred.
+insert_letter;prefe__ed (предпочёл);rr;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: preferred.
+choose;prefered / preferred;preferred;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: preferred.
+fix_error;prefered;preferred;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: preferred.
+insert_letter;ru__ing (бег);nn;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: running.
+choose;runing / running;running;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: running.
+fix_error;runing;running;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: running.
+insert_letter;swi__ing (плавание);mm;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: swimming.
+choose;swiming / swimming;swimming;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: swimming.
+fix_error;swiming;swimming;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: swimming.
+insert_letter;sho__ing (покупки, шопинг);pp;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: shopping.
+choose;shopping / shoping;shopping;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: shopping.
+fix_error;shoping;shopping;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: shopping.
+insert_letter;forge__ing (забывая);tt;Удвоение согласной перед -ing и -ed;3;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: forgetting.
+choose;forgeting / forgetting;forgetting;Удвоение согласной перед -ing и -ed;3;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: forgetting.
+fix_error;forgeting;forgetting;Удвоение согласной перед -ing и -ed;3;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: forgetting.
+insert_letter;commi__ed (совершил);tt;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: committed.
+choose;committed / commited;committed;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: committed.
+fix_error;commited;committed;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: committed.
+insert_letter;admi__ed (признал);tt;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: admitted.
+choose;admitted / admited;admitted;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: admitted.
+fix_error;admited;admitted;Удвоение согласной перед -ing и -ed;2;Если ударение падает на последний слог с одной согласной после краткой гласной, согласная удваивается. Правильно: admitted.
+insert_letter;visi_ed (посетил);t;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: visited.
+choose;visited / visitted;visited;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: visited.
+fix_error;visitted;visited;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: visited.
+insert_letter;liste_ed (слушал);n;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: listened.
+choose;listened / listenned;listened;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: listened.
+fix_error;listenned;listened;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: listened.
+insert_letter;ope_ed (открыл);n;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: opened.
+choose;openned / opened;opened;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: opened.
+fix_error;openned;opened;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: opened.
+insert_letter;offe_ed (предложил);r;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: offered.
+choose;offerred / offered;offered;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: offered.
+fix_error;offerred;offered;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: offered.
+insert_letter;develo_ing (развивающийся);p;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: developing.
+choose;developping / developing;developing;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: developing.
+fix_error;developping;developing;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: developing.
+insert_letter;happe_ed (случился);n;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: happened.
+choose;happenned / happened;happened;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: happened.
+fix_error;happenned;happened;Без удвоения в безударном слоге;3;Если ударение не на последнем слоге, конечная согласная перед -ing/-ed не удваивается. Правильно: happened.
+insert_letter;a__ress (адрес);dd;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: address.
+choose;address / adress;address;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: address.
+fix_error;adress;address;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: address.
+insert_letter;su__ess (успех);cc;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: success.
+choose;sucess / success;success;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: success.
+fix_error;sucess;success;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: success.
+insert_letter;acco__odate (размещать, приспосабливать);mm;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: accommodate.
+choose;accomodate / accommodate;accommodate;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: accommodate.
+fix_error;accomodate;accommodate;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: accommodate.
+insert_letter;emba__ass (смущать);rr;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: embarrass.
+choose;embarrass / embarass;embarrass;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: embarrass.
+fix_error;embarass;embarrass;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: embarrass.
+insert_letter;po__ession (владение);ss;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: possession.
+choose;possession / posession;possession;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: possession.
+fix_error;posession;possession;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: possession.
+insert_letter;o__asion (случай, повод);cc;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: occasion.
+choose;ocasion / occasion;occasion;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: occasion.
+fix_error;ocasion;occasion;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: occasion.
+insert_letter;co__ittee (комитет);mm;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: committee.
+choose;comittee / committee;committee;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: committee.
+fix_error;comittee;committee;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: committee.
+insert_letter;reco__end (рекомендовать);mm;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: recommend.
+choose;recommend / recomend;recommend;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: recommend.
+fix_error;recomend;recommend;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: recommend.
+insert_letter;tomo__ow (завтра);rr;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: tomorrow.
+choose;tommorow / tomorrow;tomorrow;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: tomorrow.
+fix_error;tommorow;tomorrow;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: tomorrow.
+insert_letter;a__ressive (агрессивный);gg;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: aggressive.
+choose;aggressive / agressive;aggressive;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: aggressive.
+fix_error;agressive;aggressive;Двойные согласные в словах;3;В этих словах двойная согласная не выводится из правила: слово нужно запомнить. Правильно: aggressive.
+insert_letter;comfort_ble (удобный);a;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: comfortable."
+choose;comfortable / comfortible;comfortable;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: comfortable."
+fix_error;comfortible;comfortable;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: comfortable."
+insert_letter;enjoy_ble (приятный);a;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: enjoyable."
+choose;enjoyible / enjoyable;enjoyable;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: enjoyable."
+fix_error;enjoyible;enjoyable;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: enjoyable."
+insert_letter;reli_ble (надёжный);a;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: reliable."
+choose;reliable / relyable;reliable;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: reliable."
+fix_error;relyable;reliable;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: reliable."
+insert_letter;accept_ble (приемлемый);a;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: acceptable."
+choose;acceptable / acceptible;acceptable;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: acceptable."
+fix_error;acceptible;acceptable;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: acceptable."
+insert_letter;poss_ble (возможный);i;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: possible."
+choose;possable / possible;possible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: possible."
+fix_error;possable;possible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: possible."
+insert_letter;vis_ble (видимый);i;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: visible."
+choose;visible / visable;visible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: visible."
+fix_error;visable;visible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: visible."
+insert_letter;terr_ble (ужасный);i;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: terrible."
+choose;terrable / terrible;terrible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: terrible."
+fix_error;terrable;terrible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: terrible."
+insert_letter;respons_ble (ответственный);i;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: responsible."
+choose;responsible / responsable;responsible;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: responsible."
+fix_error;responsable;responsible;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: responsible."
+insert_letter;incred_ble (невероятный);i;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: incredible."
+choose;incredable / incredible;incredible;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: incredible."
+fix_error;incredable;incredible;Суффиксы -able и -ible;3;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: incredible."
+insert_letter;avail_ble (доступный);a;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: available."
+choose;availible / available;available;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: available."
+fix_error;availible;available;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: available."
+insert_letter;sens_ble (разумный);i;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: sensible."
+choose;sensable / sensible;sensible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: sensible."
+fix_error;sensable;sensible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: sensible."
+insert_letter;flex_ble (гибкий);i;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: flexible."
+choose;flexable / flexible;flexible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: flexible."
+fix_error;flexable;flexible;Суффиксы -able и -ible;2;"-able чаще присоединяется к целому слову, -ible — к корню; чёткого правила нет, пары запоминают. Правильно: flexible."
+insert_letter;import_nce (важность);a;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: importance.
+choose;importance / importence;importance;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: importance.
+fix_error;importence;importance;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: importance.
+insert_letter;differ_nce (разница);e;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: difference.
+choose;differance / difference;difference;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: difference.
+fix_error;differance;difference;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: difference.
+insert_letter;independ_nce (независимость);e;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: independence.
+choose;independence / independance;independence;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: independence.
+fix_error;independance;independence;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: independence.
+insert_letter;perform_nce (выступление);a;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: performance.
+choose;performance / performence;performance;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: performance.
+fix_error;performence;performance;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: performance.
+insert_letter;experi_nce (опыт);e;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: experience.
+choose;experience / experiance;experience;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: experience.
+fix_error;experiance;experience;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: experience.
+insert_letter;appear_nce (внешность);a;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: appearance.
+choose;appearance / appearence;appearance;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: appearance.
+fix_error;appearence;appearance;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: appearance.
+insert_letter;exist_nce (существование);e;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: existence.
+choose;existence / existance;existence;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: existence.
+fix_error;existance;existence;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: existence.
+insert_letter;abs_nce (отсутствие);e;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: absence.
+choose;absance / absence;absence;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: absence.
+fix_error;absance;absence;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: absence.
+insert_letter;intellig_nce (интеллект);e;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: intelligence.
+choose;intelligance / intelligence;intelligence;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: intelligence.
+fix_error;intelligance;intelligence;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: intelligence.
+insert_letter;sil_nce (тишина);e;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: silence.
+choose;silance / silence;silence;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: silence.
+fix_error;silance;silence;Окончания -ance и -ence;2;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: silence.
+insert_letter;maint_nance (обслуживание);e;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: maintenance.
+choose;maintainance / maintenance;maintenance;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: maintenance.
+fix_error;maintainance;maintenance;Окончания -ance и -ence;3;Выбор между -ance и -ence зависит от слова: пары запоминают. Правильно: maintenance.
+insert_letter;danger__s (опасный);ou;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: dangerous.
+choose;dangerous / dangerus;dangerous;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: dangerous.
+fix_error;dangerus;dangerous;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: dangerous.
+insert_letter;seri_us (серьёзный);o;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: serious.
+choose;serious / serius;serious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: serious.
+fix_error;serius;serious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: serious.
+insert_letter;curi_us (любопытный);o;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: curious.
+choose;curious / curius;curious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: curious.
+fix_error;curius;curious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: curious.
+insert_letter;fam_us (известный);o;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: famous.
+choose;famus / famous;famous;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: famous.
+fix_error;famus;famous;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: famous.
+insert_letter;vari_us (разный);o;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: various.
+choose;varius / various;various;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: various.
+fix_error;varius;various;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: various.
+insert_letter;obvi_us (очевидный);o;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: obvious.
+choose;obvius / obvious;obvious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: obvious.
+fix_error;obvius;obvious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: obvious.
+insert_letter;nerv_us (нервный);o;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: nervous.
+choose;nervous / nervus;nervous;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: nervous.
+fix_error;nervus;nervous;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: nervous.
+insert_letter;enorm_us (огромный);o;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: enormous.
+choose;enormous / enormus;enormous;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: enormous.
+fix_error;enormus;enormous;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: enormous.
+insert_letter;courag_ous (храбрый);e;Окончание -ous;3;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: courageous.
+choose;couragous / courageous;courageous;Окончание -ous;3;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: courageous.
+fix_error;couragous;courageous;Окончание -ous;3;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: courageous.
+insert_letter;relig_ous (религиозный);i;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: religious.
+choose;religous / religious;religious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: religious.
+fix_error;religous;religious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: religious.
+insert_letter;delic_ous (вкусный);i;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: delicious.
+choose;delicous / delicious;delicious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: delicious.
+fix_error;delicous;delicious;Окончание -ous;2;У прилагательных на -ous перед окончанием нередко стоят гласные: -ious, -eous. Правильно: delicious.
+insert_letter;_nife (нож);k;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: knife.
+choose;nife / knife;knife;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: knife.
+fix_error;nife;knife;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: knife.
+insert_letter;knowle_ge (знание);d;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: knowledge.
+choose;knowledge / knowlege;knowledge;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: knowledge.
+fix_error;knowlege;knowledge;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: knowledge.
+insert_letter;_rong (неправильный);w;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: wrong.
+choose;rong / wrong;wrong;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: wrong.
+fix_error;rong;wrong;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: wrong.
+insert_letter;lis_en (слушать);t;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: listen.
+choose;lisen / listen;listen;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: listen.
+fix_error;lisen;listen;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: listen.
+insert_letter;cas_le (замок);t;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: castle.
+choose;castle / casle;castle;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: castle.
+fix_error;casle;castle;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: castle.
+insert_letter;i_land (остров);s;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: island.
+choose;iland / island;island;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: island.
+fix_error;iland;island;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: island.
+insert_letter;dou_t (сомнение);b;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: doubt.
+choose;doubt / dout;doubt;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: doubt.
+fix_error;dout;doubt;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: doubt.
+insert_letter;de_t (долг);b;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: debt.
+choose;det / debt;debt;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: debt.
+fix_error;det;debt;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: debt.
+insert_letter;We_nesday (среда);d;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: Wednesday.
+choose;Wednesday / Wensday;Wednesday;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: Wednesday.
+fix_error;Wensday;Wednesday;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: Wednesday.
+insert_letter;Feb_uary (февраль);r;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: February.
+choose;February / Febuary;February;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: February.
+fix_error;Febuary;February;Непроизносимые согласные;2;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: February.
+insert_letter;gover_ment (правительство);n;Непроизносимые согласные;3;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: government.
+choose;goverment / government;government;Непроизносимые согласные;3;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: government.
+fix_error;goverment;government;Непроизносимые согласные;3;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: government.
+insert_letter;_sychology (психология);p;Непроизносимые согласные;3;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: psychology.
+choose;sychology / psychology;psychology;Непроизносимые согласные;3;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: psychology.
+fix_error;sychology;psychology;Непроизносимые согласные;3;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: psychology.
+insert_letter;thum_ (большой палец);b;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: thumb.
+choose;thumb / thum;thumb;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: thumb.
+fix_error;thum;thumb;Непроизносимые согласные;1;Одна из согласных в слове не произносится, но на письме сохраняется. Правильно: thumb.
+insert_letter;_ity (город);c;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: city.
+choose;sity / city;city;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: city.
+fix_error;sity;city;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: city.
+insert_letter;_ycle (цикл);c;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: cycle.
+choose;cycle / sycle;cycle;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: cycle.
+fix_error;sycle;cycle;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: cycle.
+insert_letter;_entle (мягкий, нежный);g;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: gentle.
+choose;jentle / gentle;gentle;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: gentle.
+fix_error;jentle;gentle;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: gentle.
+insert_letter;ma_ic (магия);g;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: magic.
+choose;majic / magic;magic;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: magic.
+fix_error;majic;magic;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: magic.
+insert_letter;ener_y (энергия);g;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: energy.
+choose;energy / enerjy;energy;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: energy.
+fix_error;enerjy;energy;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: energy.
+insert_letter;_iant (гигант);g;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: giant.
+choose;jiant / giant;giant;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: giant.
+fix_error;jiant;giant;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: giant.
+insert_letter;_ircle (круг);c;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: circle.
+choose;circle / sircle;circle;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: circle.
+fix_error;sircle;circle;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: circle.
+insert_letter;pen_il (карандаш);c;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: pencil.
+choose;pensil / pencil;pencil;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: pencil.
+fix_error;pensil;pencil;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: pencil.
+insert_letter;_iraffe (жираф);g;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: giraffe.
+choose;giraffe / jiraffe;giraffe;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: giraffe.
+fix_error;jiraffe;giraffe;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: giraffe.
+insert_letter;de_ide (решать);c;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: decide.
+choose;decide / deside;decide;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: decide.
+fix_error;deside;decide;Буквы C и G перед e, i, y;1;Перед e, i, y буква c читается как [s], а g чаще как [dʒ]. Правильно: decide.
+insert_letter;__one (телефон);ph;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: phone.
+choose;phone / fone;phone;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: phone.
+fix_error;fone;phone;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: phone.
+insert_letter;__oto (фотография);ph;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: photo.
+choose;photo / foto;photo;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: photo.
+fix_error;foto;photo;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: photo.
+insert_letter;__rase (фраза);ph;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: phrase.
+choose;frase / phrase;phrase;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: phrase.
+fix_error;frase;phrase;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: phrase.
+insert_letter;__ysics (физика);ph;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: physics.
+choose;fisics / physics;physics;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: physics.
+fix_error;fisics;physics;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: physics.
+insert_letter;al__abet (алфавит);ph;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: alphabet.
+choose;alfabet / alphabet;alphabet;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: alphabet.
+fix_error;alfabet;alphabet;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: alphabet.
+insert_letter;ele__ant (слон);ph;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: elephant.
+choose;elefant / elephant;elephant;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: elephant.
+fix_error;elefant;elephant;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: elephant.
+insert_letter;enou__ (достаточно);gh;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: enough.
+choose;enough / enuf;enough;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: enough.
+fix_error;enuf;enough;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: enough.
+insert_letter;tou__ (жёсткий, трудный);gh;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: tough.
+choose;tuf / tough;tough;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: tough.
+fix_error;tuf;tough;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: tough.
+insert_letter;lau__ (смеяться);gh;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: laugh.
+choose;laf / laugh;laugh;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: laugh.
+fix_error;laf;laugh;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: laugh.
+insert_letter;cou__ (кашель);gh;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: cough.
+choose;cough / cof;cough;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: cough.
+fix_error;cof;cough;Звук [f]: ph и gh;1;Звук [f] на письме передаётся сочетаниями ph и gh. Правильно: cough.
+insert_letter;informa_ion (информация);t;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: information.
+choose;information / informasion;information;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: information.
+fix_error;informasion;information;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: information.
+insert_letter;educa_ion (образование);t;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: education.
+choose;education / educasion;education;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: education.
+fix_error;educasion;education;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: education.
+insert_letter;situa_ion (ситуация);t;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: situation.
+choose;situation / situasion;situation;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: situation.
+fix_error;situasion;situation;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: situation.
+insert_letter;conversa_ion (разговор);t;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: conversation.
+choose;conversasion / conversation;conversation;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: conversation.
+fix_error;conversasion;conversation;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: conversation.
+insert_letter;deci_ion (решение);s;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: decision.
+choose;decision / decition;decision;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: decision.
+fix_error;decition;decision;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: decision.
+insert_letter;discu__ion (обсуждение);ss;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: discussion.
+choose;discussion / discusion;discussion;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: discussion.
+fix_error;discusion;discussion;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: discussion.
+insert_letter;permi__ion (разрешение);ss;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: permission.
+choose;permition / permission;permission;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: permission.
+fix_error;permition;permission;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: permission.
+insert_letter;televi_ion (телевидение);s;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: television.
+choose;television / televition;television;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: television.
+fix_error;televition;television;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: television.
+insert_letter;conclu_ion (вывод);s;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: conclusion.
+choose;conclution / conclusion;conclusion;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: conclusion.
+fix_error;conclution;conclusion;Окончания -tion и -sion;3;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: conclusion.
+insert_letter;confu_ion (путаница);s;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: confusion.
+choose;confusion / confution;confusion;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: confusion.
+fix_error;confution;confusion;Окончания -tion и -sion;2;Окончания звучат похоже, но пишутся по-разному: -tion, -sion, -ssion. Правильно: confusion.
+insert_letter;mi__pell (писать с ошибкой);ss;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: misspell.
+choose;mispell / misspell;misspell;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: misspell.
+fix_error;mispell;misspell;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: misspell.
+insert_letter;u__atural (неестественный);nn;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: unnatural.
+choose;unnatural / unatural;unnatural;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: unnatural.
+fix_error;unatural;unnatural;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: unnatural.
+insert_letter;di__atisfied (недовольный);ss;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: dissatisfied.
+choose;dissatisfied / disatisfied;dissatisfied;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: dissatisfied.
+fix_error;disatisfied;dissatisfied;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: dissatisfied.
+insert_letter;i__egular (нерегулярный);rr;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: irregular.
+choose;iregular / irregular;irregular;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: irregular.
+fix_error;iregular;irregular;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: irregular.
+insert_letter;i__ediately (немедленно);mm;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: immediately.
+choose;immediately / imediately;immediately;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: immediately.
+fix_error;imediately;immediately;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: immediately.
+insert_letter;i__egal (незаконный);ll;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: illegal.
+choose;illegal / ilegal;illegal;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: illegal.
+fix_error;ilegal;illegal;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: illegal.
+insert_letter;i__elevant (неуместный);rr;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: irrelevant.
+choose;irrelevant / irelevant;irrelevant;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: irrelevant.
+fix_error;irelevant;irrelevant;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: irrelevant.
+insert_letter;u__ecessary (ненужный);nn;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: unnecessary.
+choose;unnecessary / unecessary;unnecessary;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: unnecessary.
+fix_error;unecessary;unnecessary;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: unnecessary.
+insert_letter;disa__ear (исчезать);pp;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: disappear.
+choose;dissapear / disappear;disappear;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: disappear.
+fix_error;dissapear;disappear;Приставка и корень;3;При добавлении приставки буквы не теряются: если приставка кончается на ту же букву, что начинает корень, получается двойная. Правильно: disappear.
+insert_letter;w__rd (странный);ei;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: weird.
+choose;wierd / weird;weird;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: weird.
+fix_error;wierd;weird;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: weird.
+insert_letter;for__gn (иностранный);ei;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: foreign.
+choose;foreign / foriegn;foreign;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: foreign.
+fix_error;foriegn;foreign;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: foreign.
+insert_letter;h__ght (высота);ei;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: height.
+choose;hieght / height;height;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: height.
+fix_error;hieght;height;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: height.
+insert_letter;l__sure (досуг);ei;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: leisure.
+choose;liesure / leisure;leisure;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: leisure.
+fix_error;liesure;leisure;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: leisure.
+insert_letter;s__ze (схватить);ei;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: seize.
+choose;seize / sieze;seize;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: seize.
+fix_error;sieze;seize;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: seize.
+insert_letter;n__ghbour (сосед);ei;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: neighbour.
+choose;nieghbour / neighbour;neighbour;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: neighbour.
+fix_error;nieghbour;neighbour;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: neighbour.
+insert_letter;th__r (их);ei;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: their.
+choose;their / thier;their;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: their.
+fix_error;thier;their;Исключения из правила i перед e;2;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: their.
+insert_letter;__ther (любой из двух);ei;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: either.
+choose;iether / either;either;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: either.
+fix_error;iether;either;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: either.
+insert_letter;w__ght (вес);ei;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: weight.
+choose;weight / wieght;weight;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: weight.
+fix_error;wieght;weight;Исключения из правила i перед e;3;В этих словах после согласной, не являющейся c, всё равно пишется «ei». Правильно: weight.
+insert_letter;r_ythm (ритм);h;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: rhythm."
+choose;rhythm / rythm;rhythm;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: rhythm."
+fix_error;rythm;rhythm;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: rhythm."
+insert_letter;colle_gue (коллега);a;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: colleague."
+choose;collegue / colleague;colleague;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: colleague."
+fix_error;collegue;colleague;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: colleague."
+insert_letter;con_cience (совесть);s;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: conscience."
+choose;conscience / concience;conscience;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: conscience."
+fix_error;concience;conscience;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: conscience."
+insert_letter;con_cious (сознающий);s;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: conscious."
+choose;conscious / concious;conscious;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: conscious."
+fix_error;concious;conscious;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: conscious."
+insert_letter;defin_tely (определённо);i;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: definitely."
+choose;definately / definitely;definitely;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: definitely."
+fix_error;definately;definitely;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: definitely."
+insert_letter;sep_rate (отдельный);a;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: separate."
+choose;seperate / separate;separate;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: separate."
+fix_error;seperate;separate;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: separate."
+insert_letter;nece__ary (необходимый);ss;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: necessary."
+choose;neccesary / necessary;necessary;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: necessary."
+fix_error;neccesary;necessary;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: necessary."
+insert_letter;enviro_ment (окружающая среда);n;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: environment."
+choose;enviroment / environment;environment;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: environment."
+fix_error;enviroment;environment;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: environment."
+insert_letter;g_arantee (гарантия);u;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: guarantee."
+choose;guarantee / garantee;guarantee;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: guarantee."
+fix_error;garantee;guarantee;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: guarantee."
+insert_letter;lib_ary (библиотека);r;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: library."
+choose;libary / library;library;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: library."
+fix_error;libary;library;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: library."
+choose;priviledge / privilege;privilege;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: privilege."
+fix_error;priviledge;privilege;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: privilege."
+insert_letter;rest_urant (ресторан);a;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: restaurant."
+choose;resturant / restaurant;restaurant;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: restaurant."
+fix_error;resturant;restaurant;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: restaurant."
+insert_letter;int_resting (интересный);e;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: interesting."
+choose;interesting / intresting;interesting;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: interesting."
+fix_error;intresting;interesting;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: interesting."
+insert_letter;veg_table (овощ);e;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: vegetable."
+choose;vegatable / vegetable;vegetable;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: vegetable."
+fix_error;vegatable;vegetable;Словарные слова с частыми ошибками;3;"Слова, в которых чаще всего ошибаются; их написание нужно запомнить. Правильно: vegetable."
+insert_letter;box_s (коробки);e;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: boxes."
+choose;boxs / boxes;boxes;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: boxes."
+fix_error;boxs;boxes;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: boxes."
+insert_letter;church_s (церкви);e;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: churches."
+choose;churchs / churches;churches;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: churches."
+fix_error;churchs;churches;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: churches."
+insert_letter;bab__s (младенцы);ie;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: babies."
+choose;babies / babys;babies;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: babies."
+fix_error;babys;babies;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: babies."
+insert_letter;kni_es (ножи);v;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: knives."
+choose;knives / knifes;knives;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: knives."
+fix_error;knifes;knives;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: knives."
+insert_letter;lea_es (листья);v;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: leaves."
+choose;leaves / leafs;leaves;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: leaves."
+fix_error;leafs;leaves;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: leaves."
+insert_letter;wol_es (волки);v;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: wolves."
+choose;wolves / wolfs;wolves;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: wolves."
+fix_error;wolfs;wolves;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: wolves."
+insert_letter;potato_s (картофелины);e;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: potatoes."
+choose;potatos / potatoes;potatoes;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: potatoes."
+fix_error;potatos;potatoes;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: potatoes."
+insert_letter;hero_s (герои);e;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: heroes."
+choose;heroes / heros;heroes;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: heroes."
+fix_error;heros;heroes;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: heroes."
+insert_letter;countr__s (страны);ie;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: countries."
+choose;countries / countrys;countries;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: countries."
+fix_error;countrys;countries;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: countries."
+insert_letter;stor__s (истории);ie;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: stories."
+choose;storys / stories;stories;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: stories."
+fix_error;storys;stories;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: stories."
+insert_letter;glass_s (стаканы, очки);e;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: glasses."
+choose;glasses / glasss;glasses;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: glasses."
+fix_error;glasss;glasses;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: glasses."
+insert_letter;bus_s (автобусы);e;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: buses."
+choose;buses / buss;buses;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: buses."
+fix_error;buss;buses;Множественное число;1;"После s, x, ch, sh добавляем -es; согласная + y даёт -ies; f/fe часто меняются на -ves; у некоторых слов на -o пишем -oes. Правильно: buses."
+insert_letter;gramm_r (грамматика);a;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: grammar.
+choose;grammer / grammar;grammar;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: grammar.
+fix_error;grammer;grammar;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: grammar.
+insert_letter;calend_r (календарь);a;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: calendar.
+choose;calendar / calender;calendar;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: calendar.
+fix_error;calender;calendar;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: calendar.
+insert_letter;popul_r (популярный);a;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: popular.
+choose;populer / popular;popular;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: popular.
+fix_error;populer;popular;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: popular.
+insert_letter;regul_r (регулярный);a;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: regular.
+choose;regular / reguler;regular;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: regular.
+fix_error;reguler;regular;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: regular.
+insert_letter;simil_r (похожий);a;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: similar.
+choose;similer / similar;similar;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: similar.
+fix_error;similer;similar;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: similar.
+insert_letter;doct_r (врач);o;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: doctor.
+choose;docter / doctor;doctor;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: doctor.
+fix_error;docter;doctor;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: doctor.
+insert_letter;profess_r (профессор);o;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: professor.
+choose;professer / professor;professor;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: professor.
+fix_error;professer;professor;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: professor.
+insert_letter;visit_r (посетитель);o;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: visitor.
+choose;visitor / visiter;visitor;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: visitor.
+fix_error;visiter;visitor;Окончания -ar, -or, -er;2;В безударном слоге звук [ə] передаётся по-разному: grammar, doctor, teacher. Правильно: visitor.
+insert_letter;ca_ch (ловить);t;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: catch.
+choose;cach / catch;catch;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: catch.
+fix_error;cach;catch;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: catch.
+insert_letter;ki_chen (кухня);t;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: kitchen.
+choose;kitchen / kichen;kitchen;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: kitchen.
+fix_error;kichen;kitchen;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: kitchen.
+insert_letter;wa_ch (смотреть);t;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: watch.
+choose;wach / watch;watch;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: watch.
+fix_error;wach;watch;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: watch.
+insert_letter;bri_ge (мост);d;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: bridge.
+choose;brige / bridge;bridge;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: bridge.
+fix_error;brige;bridge;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: bridge.
+insert_letter;ju_ge (судья);d;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: judge.
+choose;juge / judge;judge;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: judge.
+fix_error;juge;judge;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: judge.
+insert_letter;ba_ge (значок);d;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: badge.
+choose;bage / badge;badge;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: badge.
+fix_error;bage;badge;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: badge.
+insert_letter;fri_ge (холодильник);d;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: fridge.
+choose;frige / fridge;fridge;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: fridge.
+fix_error;frige;fridge;Сочетания -tch и -dge;2;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: fridge.
+insert_letter;pi_ch (площадка);t;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: pitch.
+choose;pitch / pich;pitch;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: pitch.
+fix_error;pich;pitch;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: pitch.
+insert_letter;e_ge (край);d;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: edge.
+choose;ege / edge;edge;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: edge.
+fix_error;ege;edge;Сочетания -tch и -dge;1;После краткой гласной звук [tʃ] пишется -tch, а [dʒ] — -dge. Правильно: edge.
+choose;The ___ is sunny today.  weather / whether;weather;Омофоны;2;weather — погода, whether — «ли».
+choose;I don't know ___ he will come.  weather / whether;whether;Омофоны;2;whether — «ли» в косвенном вопросе.
+choose;The medicine had a strong ___ on him.  affect / effect;effect;Омофоны;2;effect — существительное (эффект), affect — глагол (влиять).
+choose;Bad news can ___ your mood.  affect / effect;affect;Омофоны;2;affect — глагол «влиять».
+choose;She is the school ___.  principal / principle;principal;Омофоны;2;principal — директор школы, principle — принцип.
+choose;It is a matter of ___.  principal / principle;principle;Омофоны;2;principle — принцип.
+choose;Everyone came ___ Tom.  accept / except;except;Омофоны;2;except — «кроме», accept — «принимать».
+choose;Please ___ my apology.  accept / except;accept;Омофоны;2;accept — «принимать».
+choose;Please be ___ in the library.  quiet / quite;quiet;Омофоны;2;quiet — тихий, quite — довольно.
+choose;The film was ___ good.  quiet / quite;quite;Омофоны;2;quite — «довольно», усиливает прилагательное.
+choose;Don't ___ your keys.  lose / loose;lose;Омофоны;2;lose — глагол «терять».
+choose;These trousers are too ___.  lose / loose;loose;Омофоны;2;loose — прилагательное «свободный».
+choose;They left ___ bags at home.  their / there;their;Омофоны;2;their — «их» (принадлежность).
+choose;Put the book over ___.  their / there;there;Омофоны;2;there — «там».
+choose;Is this ___ pen?  your / you're;your;Омофоны;2;your — «твой», you're = you are.
+choose;I think ___ right.  your / you're;you're;Омофоны;2;you're — сокращение от you are.
+choose;The dog wagged ___ tail.  its / it's;its;Омофоны;2;its — «его/её» (принадлежность), it's = it is.
+choose;___ raining outside.  Its / It's;It's;Омофоны;2;It's — сокращение от it is.
+choose;I have ___ brothers.  too / two;two;Омофоны;2;two — число 2, too — «тоже, слишком».
+choose;She wants to come ___.  too / to;too;Омофоны;2;too — «тоже».

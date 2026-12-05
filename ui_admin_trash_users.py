@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-
-################################################################################
-## Form generated from reading UI file 'admin_trash_users.ui'
-##
-## Created by: Qt User Interface Compiler version 6.11.2
-##
-## WARNING! All changes made in this file will be lost when recompiling UI file!
-################################################################################
-
 from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
     QMetaObject, QObject, QPoint, QRect,
     QSize, QTime, QUrl, Qt)
@@ -19,7 +9,10 @@ from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QHBoxLayout,
     QHeaderView, QLabel, QLineEdit, QMainWindow,
     QPushButton, QSizePolicy, QSpacerItem, QTableView,
     QVBoxLayout, QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -208,7 +201,6 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout.addWidget(self.pushButton_6)
 
-
         self.horizontalLayout_2.addLayout(self.horizontalLayout)
 
         self.label_6 = QLabel(self.frame)
@@ -240,9 +232,7 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_2.addWidget(self.pushButton)
 
-
         self.verticalLayout_6.addLayout(self.horizontalLayout_2)
-
 
         self.verticalLayout_2.addWidget(self.frame)
 
@@ -373,7 +363,6 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_3.addWidget(self.pushButton_13)
 
-
         self.verticalLayout.addLayout(self.horizontalLayout_3)
 
         self.tableView = QTableView(self.centralwidget)
@@ -446,9 +435,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout.addWidget(self.tableView)
 
-
         self.verticalLayout_2.addLayout(self.verticalLayout)
-
 
         self.verticalLayout_3.addLayout(self.verticalLayout_2)
 
@@ -457,7 +444,6 @@ class Ui_MainWindow(object):
         self.retranslateUi(MainWindow)
 
         QMetaObject.connectSlotsByName(MainWindow)
-    # setupUi
 
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"\u041a\u043e\u0440\u0437\u0438\u043d\u0430", None))
@@ -477,5 +463,3 @@ class Ui_MainWindow(object):
         self.pushButton_11.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0447\u0438\u0441\u0442\u0438\u0442\u044c \u0432\u0441\u0451", None))
         self.lineEdit_3.setPlaceholderText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u0438\u0441\u043a", None))
         self.pushButton_13.setText(QCoreApplication.translate("MainWindow", u"\u041d\u0430\u0439\u0442\u0438", None))
-    # retranslateUi
-

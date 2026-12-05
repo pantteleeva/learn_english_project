@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-
-################################################################################
-## Form generated from reading UI file 'prepod_exercise.ui'
-##
-## Created by: Qt User Interface Compiler version 6.11.2
-##
-## WARNING! All changes made in this file will be lost when recompiling UI file!
-################################################################################
-
 from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
     QMetaObject, QObject, QPoint, QRect,
     QSize, QTime, QUrl, Qt)
@@ -19,7 +9,10 @@ from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QGridLayout,
     QHBoxLayout, QHeaderView, QLabel, QLineEdit,
     QMainWindow, QPushButton, QSizePolicy, QSpacerItem,
     QTableView, QVBoxLayout, QWidget)
-import resources_rc
+try:
+    import resources_rc
+except ImportError:
+    pass
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -153,7 +146,6 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout.addWidget(self.pushButton_6)
 
-
         self.horizontalLayout_2.addLayout(self.horizontalLayout)
 
         self.label_6 = QLabel(self.frame)
@@ -185,9 +177,7 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_2.addWidget(self.pushButton)
 
-
         self.gridLayout.addLayout(self.horizontalLayout_2, 0, 0, 1, 1)
-
 
         self.verticalLayout_10.addWidget(self.frame)
 
@@ -307,7 +297,6 @@ class Ui_MainWindow(object):
 "}")
 
         self.horizontalLayout_4.addWidget(self.pushButton_13)
-
 
         self.verticalLayout_10.addLayout(self.horizontalLayout_4)
 
@@ -458,7 +447,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_2.addWidget(self.comboBox)
 
-
         self.verticalLayout_8.addLayout(self.verticalLayout_2)
 
         self.verticalLayout = QVBoxLayout()
@@ -490,7 +478,6 @@ class Ui_MainWindow(object):
 "}")
 
         self.verticalLayout.addWidget(self.lineEdit_2)
-
 
         self.verticalLayout_8.addLayout(self.verticalLayout)
 
@@ -539,7 +526,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_3.addWidget(self.comboBox_2)
 
-
         self.verticalLayout_8.addLayout(self.verticalLayout_3)
 
         self.verticalLayout_5 = QVBoxLayout()
@@ -587,7 +573,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_5.addWidget(self.comboBox_4)
 
-
         self.verticalLayout_8.addLayout(self.verticalLayout_5)
 
         self.verticalLayout_7 = QVBoxLayout()
@@ -620,7 +605,6 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_7.addWidget(self.lineEdit_5)
 
-
         self.verticalLayout_8.addLayout(self.verticalLayout_7)
 
         self.verticalLayout_6 = QVBoxLayout()
@@ -652,7 +636,6 @@ class Ui_MainWindow(object):
 "}")
 
         self.verticalLayout_6.addWidget(self.lineEdit_4)
-
 
         self.verticalLayout_8.addLayout(self.verticalLayout_6)
 
@@ -696,18 +679,13 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout_3.addWidget(self.pushButton_8)
 
-
         self.verticalLayout_8.addLayout(self.horizontalLayout_3)
-
 
         self.verticalLayout_9.addLayout(self.verticalLayout_8)
 
-
         self.horizontalLayout_5.addWidget(self.frame_2)
 
-
         self.verticalLayout_10.addLayout(self.horizontalLayout_5)
-
 
         self.verticalLayout_11.addLayout(self.verticalLayout_10)
 
@@ -716,7 +694,6 @@ class Ui_MainWindow(object):
         self.retranslateUi(MainWindow)
 
         QMetaObject.connectSlotsByName(MainWindow)
-    # setupUi
 
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"\u0423\u043f\u0440\u0430\u0436\u043d\u0435\u043d\u0438\u044f", None))
@@ -743,5 +720,3 @@ class Ui_MainWindow(object):
         self.label_10.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u044b\u0439 \u043e\u0442\u0432\u0435\u0442", None))
         self.pushButton_7.setText(QCoreApplication.translate("MainWindow", u"\u0421\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u044c", None))
         self.pushButton_8.setText(QCoreApplication.translate("MainWindow", u"\u041e\u0442\u043c\u0435\u043d\u0430", None))
-    # retranslateUi
-

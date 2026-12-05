@@ -1,0 +1,11 @@
+PySide6
+SQLAlchemy>=2.0
+PyMySQL
+argon2-cffi
+bcrypt
+openpyxl
+reportlab
+edge-tts
+dnspython
+cryptography
+keyring
